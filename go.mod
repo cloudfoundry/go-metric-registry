@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	code.cloudfoundry.org/tlsconfig v0.77.0
 	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.47.3
+	github.com/onsi/gomega v1.47.4
 	github.com/prometheus/client_golang v1.25.0
 )
 
